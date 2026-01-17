@@ -1,0 +1,16 @@
+a,b = 0,1
+
+if a == b:
+    print("a is equal to b")
+if a != b:
+    print("a is not equal to b")
+if a > b:
+    print("a is greater than b")
+if a < b:
+    print("a is less than b")
+if a <= b:
+    print("a is less or equal to b")
+if a >= b:
+    print("a is greater than or equal to b")
+if a == b and b > 1:
+    print("a is equal to b")
